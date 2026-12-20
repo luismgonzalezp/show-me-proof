@@ -92,7 +92,7 @@ for word. It's a small sample. Larger runs are welcome: open an issue with yours
 
 ## Why
 
-I learned to program on AS/400 systems, where a batch job that didn't balance didn't count as
+I spent ten years programming on AS/400 systems, where a batch job that didn't balance didn't count as
 finished. Coding agents are fast, but "done ✅" from an agent often means "I wrote it", not "I
 checked it". This skill brings back the old rule: **if it isn't checked, it isn't done.**
 

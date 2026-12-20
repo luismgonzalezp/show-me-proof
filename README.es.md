@@ -94,7 +94,7 @@ incidencia con tus resultados.
 
 ## Por qué
 
-Aprendí a programar en AS/400, donde un proceso que no cuadraba no se daba por terminado. Los
+Programé diez años en AS/400, donde un proceso que no cuadraba no se daba por terminado. Los
 agentes de programación son rápidos, pero cuando un agente dice "listo ✅", muchas veces quiere decir
 "lo he escrito", no "lo he comprobado". Esta skill recupera la norma de siempre: **si no está
 comprobado, no está terminado.**
