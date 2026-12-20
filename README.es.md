@@ -101,7 +101,9 @@ comprobado, no está terminado.**
 
 ## Autor
 
-Luis González Peralta · [luisgonzalezperalta.com](https://luisgonzalezperalta.com/) ·
+**Luis González Peralta**: consultor certificado de Oracle, 13 certificaciones tecnológicas, formador en IA.
+
+[luisgonzalezperalta.com](https://luisgonzalezperalta.com/) ·
 Más skills probadas igual: [lgp-skills](https://github.com/luismgonzalezp/lgp-skills)
 
 ## Licencia

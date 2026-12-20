@@ -98,7 +98,9 @@ checked it". This skill brings back the old rule: **if it isn't checked, it isn'
 
 ## Author
 
-Luis González Peralta · [luisgonzalezperalta.com](https://luisgonzalezperalta.com/) ·
+**Luis González Peralta**: Oracle-certified consultant, 13 tech certifications, AI trainer.
+
+[luisgonzalezperalta.com](https://luisgonzalezperalta.com/) ·
 More skills, tested the same way: [lgp-skills](https://github.com/luismgonzalezp/lgp-skills)
 
 ## License
