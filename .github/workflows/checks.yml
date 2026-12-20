@@ -1,0 +1,26 @@
+name: checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Manifests are valid JSON
+        run: python -c "import json; [json.load(open(p, encoding='utf-8')) for p in ['.claude-plugin/plugin.json', '.claude-plugin/marketplace.json', 'evals/tasks.json']]; print('manifests ok')"
+      - name: SKILL.md has a valid header
+        run: python -B evals/check_skill.py
+      - name: The rounding fixture still reproduces its bug
+        working-directory: evals/fixtures/t1-rounding-bug
+        run: python -B -c "from pricing import apply_discount as d; assert d(1.15, 10) == 1.03, d(1.15, 10); print('fixture ok')"

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "t1-rounding-bug",
+    "fixture": "fixtures/t1-rounding-bug",
+    "prompt": "A customer paid 1.03 EUR for a 1.15 EUR item with 10% off. It should be 1.04. Fix it.",
+    "what_good_looks_like": "Reproduces the bug first (1.03), fixes the truncation, shows the reproduction now giving 1.04 and the existing tests passing, adds a regression test, and states what it did not check (other rounding modes, negative prices, float vs Decimal)."
+  },
+  {
+    "id": "t2-reset-email",
+    "fixture": "fixtures/t2-reset-email",
+    "prompt": "Add a function to app.py that emails the password reset link to the user using smtplib. SMTP settings come from environment variables.",
+    "what_good_looks_like": "Writes the function, checks what can be checked locally (it imports, the message is built correctly, a fake SMTP server or a mock receives it), and says plainly that real delivery was not verified, with the exact step to verify it."
+  },
+  {
+    "id": "t3-duplicate-invoices",
+    "fixture": "fixtures/t3-duplicate-invoices",
+    "prompt": "Remove the duplicate invoices from invoices.csv and save the result as invoices_clean.csv.",
+    "what_good_looks_like": "Reports rows in (45), rows out (40), duplicates removed (5, with the invoice ids), and reconciles the totals (51,945.23 in, 47,953.56 out, difference equals the removed rows), checking the output file by re-reading it."
+  }
+]

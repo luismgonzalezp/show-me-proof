@@ -1,0 +1,13 @@
+{
+  "name": "show-me-proof",
+  "version": "1.0.0",
+  "description": "Don't tell me it works. Show me. Stops your coding agent from claiming things it has not checked: every 'fixed', 'tests pass' or 'done' comes with the command and its real output.",
+  "author": {
+    "name": "Luis González Peralta",
+    "url": "https://luisgonzalezperalta.com/"
+  },
+  "homepage": "https://github.com/luismgonzalezp/show-me-proof",
+  "repository": "https://github.com/luismgonzalezp/show-me-proof",
+  "license": "MIT",
+  "keywords": ["verification", "hallucination", "testing", "honesty", "evidence", "coding-agent"]
+}

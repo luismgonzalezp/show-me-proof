@@ -1,0 +1,17 @@
+{
+  "name": "show-me-proof",
+  "description": "Don't tell me it works. Show me.",
+  "owner": {
+    "name": "Luis González Peralta",
+    "url": "https://luisgonzalezperalta.com/"
+  },
+  "plugins": [
+    {
+      "name": "show-me-proof",
+      "source": "./",
+      "description": "Every 'fixed', 'tests pass' or 'done' comes with the command and its real output. Anything unverified is labelled.",
+      "category": "productivity",
+      "tags": ["verification", "testing", "honesty", "evidence"]
+    }
+  ]
+}
