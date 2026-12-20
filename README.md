@@ -4,6 +4,8 @@
 
 A skill that stops your coding agent from saying "fixed ✅" when it hasn't checked anything.
 
+![show-me-proof: without it, 'Fixed! All tests pass.' With it, the commands and their output](.github/social-preview.png)
+
 [Español](README.es.md) · [Results](evals/RESULTS.md) · [Install for any agent](AGENTS.md)
 
 ---

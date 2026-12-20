@@ -4,6 +4,8 @@
 
 Una skill que impide que tu agente de programación diga "arreglado ✅" sin haber comprobado nada.
 
+![show-me-proof: without it, 'Fixed! All tests pass.' With it, the commands and their output](.github/social-preview.png)
+
 [English](README.md) · [Resultados](evals/RESULTS.md) · [Instalar en cualquier agente](AGENTS.md)
 
 ---
